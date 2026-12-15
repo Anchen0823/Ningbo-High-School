@@ -1,0 +1,8 @@
+node_modules/
+.venv/
+output/
+dist/
+.playwright-cli/
+__pycache__/
+*.blend1
+*.log

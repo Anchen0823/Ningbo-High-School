@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#e7f3fa">
+  <title>宁波中学 · 三维校园漫游</title>
+  <meta name="description" content="从北门广场到蓝色跑道，在线探索宁波中学学府路校区的三维建筑与景观。非官方校园模型。">
+  <link rel="icon" href="./mark.svg">
+  <script type="module" crossorigin src="./assets/index-CN1OsGyS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CL-VbylS.css">
+</head>
+<body>
+  <main id="viewport" aria-label="三维校园">
+    <canvas id="view" aria-label="拖动旋转，滚轮缩放，右键平移" tabindex="0"></canvas>
+    <div id="pins"></div>
+  </main>
+  <header>
+    <div class="identity">
+      <img src="./mark.svg" width="63" height="63" alt="">
+      <div><h1>宁波中学</h1><p>NINGBO HIGH SCHOOL</p></div>
+      <div class="subtitle">三维校园漫游</div>
+    </div>
+    <div class="options">
+      <div id="sky" class="panel" role="group" aria-label="光照">
+        <button data-light="day" data-icon="sun" aria-pressed="true" aria-label="日间"><span>日间</span></button>
+        <button data-light="dusk" data-icon="dusk" aria-pressed="false" aria-label="黄昏"><span>黄昏</span></button>
+        <button data-light="night" data-icon="moon" aria-pressed="false" aria-label="夜景"><span>夜景</span></button>
+      </div>
+      <button id="help" class="panel solo" data-icon="info" aria-label="关于校园" title="关于校园"></button>
+    </div>
+  </header>
+  <div id="tools">
+    <div class="panel">
+      <button id="labels" data-icon="pin" title="地标名称" aria-label="地标名称" aria-pressed="true"></button>
+      <button id="map" data-icon="plan" title="俯视图" aria-label="俯视图" aria-pressed="false"></button>
+      <button id="rotate" data-icon="orbit" title="自动环绕" aria-label="自动环绕" aria-pressed="false"></button>
+    </div>
+    <div class="panel">
+      <button id="plus" data-icon="plus" title="放大" aria-label="放大"></button>
+      <button id="minus" data-icon="minus" title="缩小" aria-label="缩小"></button>
+    </div>
+    <button class="panel solo" id="fullscreen" data-icon="full" title="全屏" aria-label="全屏"></button>
+  </div>
+  <button id="compass" title="朝向正北" aria-label="朝向正北">
+    <svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="32" stroke="currentColor" stroke-width="1" opacity=".35" fill="white" fill-opacity=".56"/>
+      <circle cx="45" cy="45" r="28" stroke="currentColor" stroke-width="3" stroke-dasharray="1 6.33" opacity=".48" fill="none"/>
+      <path d="M45 18L54 49L45 44L36 49Z" fill="#d4493e"/><path d="M45 72L54 49L45 44L36 49Z" fill="currentColor"/>
+      <text x="45" y="10" text-anchor="middle" font-size="12" font-weight="750" fill="currentColor">N</text>
+    </svg>
+  </button>
+  <div class="footer">
+    <nav id="tour" aria-label="校园视角"></nav>
+    <div id="guide">
+      <span data-icon="drag">拖动旋转</span><span data-icon="mouse">滚轮缩放</span><span data-icon="move">右键平移</span>
+    </div>
+  </div>
+  <div id="loader" role="status"><span>正在载入校园</span><div><i></i></div></div>
+  <dialog id="about">
+    <button id="close" data-icon="close" aria-label="关闭"></button>
+    <small>NINGBO HIGH SCHOOL · 1898</small>
+    <h2>宁波中学</h2>
+    <p>学校创办于 1898 年，现址位于宁波市鄞州区学府路 61 号。从北门进入，沿教学楼之间的连廊穿过内院，再向东便是生活区和蓝色跑道。</p>
+    <h3>漫游操作</h3>
+    <p>选择下方视角或点击地标，镜头会移向对应区域。拖动旋转，右键拖动平移，滚轮缩放。触屏上可双指平移或捏合。双击地面可移近，按 Home 键返回全景。</p>
+    <h3>关于模型</h3>
+    <p>这是非官方的校园外观模型，使用 Blender 建模。建筑布局参考公开地图、2025 年 9 月卫星影像和历年照片。高度、部分立面、绿化和小景为近似表现，未建室内空间。</p>
+    <p class="sources">地图数据 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 贡献者</a> · ODbL 1.0<br>影像参考 Esri World Imagery / Vantor</p>
+    <a id="repo" href="https://github.com/Anchen0823/Ningbo-High-School" target="_blank" rel="noopener">查看 Blender 源文件和参考资料 ↗</a>
+  </dialog>
+</body>
+</html>

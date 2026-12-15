@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" stroke="#164c92" stroke-width="2.2">
+<circle cx="40" cy="40" r="38" fill="#ffffff" fill-opacity=".65"/><circle cx="40" cy="40" r="33" stroke-width=".9"/>
+<path d="M15 25Q39 18 65 25M19 24Q20 42 35 51L32 24M57 24Q51 28 49 50L40 55L40 23M23 34H32M63 25Q58 40 54 45" stroke-width="3.2"/>
+<path d="M15 48Q24 43 36 53Q40 56 44 53Q56 43 65 48M18 53Q25 50 36 58Q40 61 44 58Q55 50 62 53"/>
+<path d="M28 16h24M36 12h8" stroke-width="1.4"/><text x="40" y="68" text-anchor="middle" stroke="none" fill="#164c92" style="font:bold 8px Georgia;letter-spacing:1px">1898</text></svg>
